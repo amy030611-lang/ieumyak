@@ -1,0 +1,11 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 가족(families) 아래 데이터만 읽고 쓸 수 있게 허용합니다. (시연 기간 한정)
+    // 그 밖의 경로는 모두 막힙니다.
+    // ※ 로그인(Authentication) 기반 접근 제한은 향후 과제입니다.
+    match /families/{familyCode}/{document=**} {
+      allow read, write: if request.time < timestamp.date(2026, 12, 31);
+    }
+  }
+}

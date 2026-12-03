@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "이음약",
+    "slug": "pill-ocr-test",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F5F0E7",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.juwoncha611.pillocrtest"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9ac5575a-a31b-4755-939c-ab7fdff5b3dd"
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "약봉투의 글씨를 촬영하기 위해 카메라를 사용합니다.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-font",
+      "expo-asset",
+      "expo-notifications",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "backgroundColor": "#F5F0E7"
+        }
+      ]
+    ]
+  }
+}
